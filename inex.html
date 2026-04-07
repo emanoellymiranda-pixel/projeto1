@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroForte | Futuro Sustentável</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #2d5a27;
+            --accent-green: #4caf50;
+            --earth-brown: #3e2723;
+            --light-bg: #f4f7f4;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: var(--light-bg);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 20px;
+        }
+
+        nav {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .hero-content h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-green);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #3d8b40;
+            transform: translateY(-3px);
+        }
+
+        /* Seção de Features */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            padding: 80px 10%;
+            background: white;
+        }
+
+        .feature-card {
+            padding: 30px;
+            text-align: center;
+            border-bottom: 4px solid var(--accent-green);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            border-radius: 8px;
+        }
+
+        .feature-card h3 {
+            margin: 15px 0;
+            color: var(--primary-green);
+        }
+
+        /* Seção Sobre */
+        .about {
+            padding: 80px 10%;
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .about-image {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 20px 20px 0px var(--primary-green);
+        }
+
+        footer {
+            background-color: var(--earth-brown);
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.2rem; }
+            nav { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Agro<span>Forte</span></div>
+    </nav>
+
+    <header>
+        <div class="hero-content">
+            <h1>O Futuro é Verde e Digital</h1>
+            <p>Unindo a força do campo com a inteligência da tecnologia sustentável para alimentar o amanhã.</p>
+            <a href="#sobre" class="btn btn-primary">Conheça nossa visão</a>
+        </div>
+    </header>
+
+    <section class="features">
+        <div class="feature-card">
+            <h3>Monitoramento Real-Time</h3>
+            <p>Dados precisos via satélite para otimizar cada semente plantada.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Emissão Zero</h3>
+            <p>Compromisso com o manejo de carbono e energias renováveis no campo.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Gestão de Recursos</h3>
+            <p>Sistemas inteligentes de irrigação que reduzem o desperdício de água em até 40%.</p>
+        </div>
+    </section>
+
+    <section id="sobre" class="about">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Plantação sustentável">
+        </div>
+        <div class="about-text">
+            <h2>Agro Forte, Futuro Sustentável</h2>
+            <br>
+            <p>Acreditamos que a produtividade não deve custar o nosso planeta. Nossa missão é equipar produtores com ferramentas que respeitem a biodiversidade, promovendo uma agricultura regenerativa e eficiente.</p>
+            <br>
+            <p>Da análise de solo por IA ao uso de defensivos biológicos, estamos construindo a nova era do agronegócio mundial.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AgroForte Tecnologia Sustentável. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
